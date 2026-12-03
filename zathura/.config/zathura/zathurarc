@@ -1,0 +1,12 @@
+# zathura-reader keybinds. Paste into ~/.config/zathura/zathurarc.
+# Use the absolute path to zr: exec does not go through your shell.
+set dbus-raise-window false
+set selection-clipboard clipboard
+set page-cache-size 100
+
+map <C-s> exec "/Users/fr4nsyz/vault/read-za-book/.venv/bin/zr start '$FILE' $PAGE $DBUS"
+map <C-e> exec "/Users/fr4nsyz/vault/read-za-book/.venv/bin/zr resume '$FILE' $PAGE $DBUS"
+map <C-p> exec "/Users/fr4nsyz/vault/read-za-book/.venv/bin/zr toggle '$FILE' $PAGE $DBUS"
+map <C-x> exec "/Users/fr4nsyz/vault/read-za-book/.venv/bin/zr stop"
+map ]     exec "/Users/fr4nsyz/vault/read-za-book/.venv/bin/zr next"
+map [     exec "/Users/fr4nsyz/vault/read-za-book/.venv/bin/zr prev"
