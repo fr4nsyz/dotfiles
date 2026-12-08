@@ -210,3 +210,6 @@ _dbus_sock=$(launchctl print gui/$(id -u)/org.freedesktop.dbus-session 2>/dev/nu
 unset _dbus_sock
 
 export PATH="/opt/homebrew/opt/llvm/bin:$PATH"
+
+# IREUL static malware triage vault
+export IREUL_VAULT="$HOME/vault/ireul/vault"
